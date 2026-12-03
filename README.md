@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=190&section=header&text=Batuhan%20Berk&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Student%20%C2%B7%20Beginner%20Developer&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Batuhan Berk" />
+<p align="center"><img src="assets/blocks-header.svg" width="100%" alt="BATUHAN: Student · Beginner Developer" /></p>
 
 <div align="center">
 
@@ -76,4 +76,4 @@ I'm a student and a beginner developer, learning by building small projects step
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1e1b4b&height=110&section=footer" width="100%" alt="" />
+<img src="assets/blocks-footer.svg" width="100%" alt="" />
